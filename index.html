@@ -1,16 +1,348 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<title>Seven Point Zero Barber Shop</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Seven Point Zero Barber Shop | Premium Salon in Cuttack</title>
+
+<meta name="description" content="Seven Point Zero Barber Shop - Premium haircut, beard trim and grooming services in Cuttack. Book appointment online.">
+
+<meta name="keywords" content="barber shop cuttack, haircut cuttack, salon cuttack">
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f0f0f;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+position:sticky;
+top:0;
+background:black;
+padding:15px;
+text-align:center;
+border-bottom:2px solid gold;
+z-index:1000;
+}
+
+header h1{
+margin:0;
+color:gold;
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+background:url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438") center/cover;
+}
+
+.hero h2{
+font-size:40px;
+background:rgba(0,0,0,0.6);
+padding:15px 25px;
+border-radius:8px;
+animation:fade 2s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(20px)}
+to{opacity:1}
+}
+
+.btn{
+background:gold;
+color:black;
+padding:12px 25px;
+border-radius:8px;
+text-decoration:none;
+margin:10px;
+display:inline-block;
+font-weight:bold;
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.review{
+background:#1a1a1a;
+padding:20px;
+border-radius:10px;
+margin:10px;
+}
+
+.about{
+max-width:800px;
+margin:auto;
+line-height:1.6;
+}
+
+form{
+max-width:400px;
+margin:auto;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:none;
+}
+
+button{
+background:gold;
+padding:12px;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+.sticky-book{
+position:fixed;
+bottom:20px;
+left:20px;
+background:gold;
+color:black;
+padding:12px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+margin-top:40px;
+}
+
+</style>
+
 </head>
 
-<body style="font-family:Arial;text-align:center;background:black;color:white">
+<body>
 
+<header>
 <h1>Seven Point Zero Barber Shop</h1>
-<p>Premium Haircut & Grooming</p>
+</header>
 
-<a href="https://wa.me/919090533370">Book on WhatsApp</a>
+<section class="hero">
+
+<h2>Premium Haircut & Beard Styling</h2>
+
+<a class="btn" href="#booking">Book Appointment</a>
+
+<a class="btn" href="tel:9090533370">Call Now</a>
+
+</section>
+
+<section class="section">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card"><h3>Haircut</h3><p>₹150</p></div>
+<div class="card"><h3>Beard Trim</h3><p>₹80</p></div>
+<div class="card"><h3>Hair Colour</h3><p>₹500</p></div>
+<div class="card"><h3>Hair Spa</h3><p>₹700</p></div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>About Our Salon</h2>
+
+<div class="about">
+
+<p>
+Seven Point Zero Barber Shop is one of the most popular grooming salons in Cuttack. 
+Our professional barbers provide premium haircuts, beard styling, hair coloring 
+and grooming services with modern techniques.
+</p>
+
+<p>
+We focus on quality service, hygiene and customer satisfaction. 
+Our goal is to give every customer a fresh and stylish look.
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+<img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+
+</div>
+
+</section>
+
+<section id="booking" class="section">
+
+<h2>Book Appointment</h2>
+
+<form onsubmit="book();return false;">
+
+<input id="name" placeholder="Your Name" required>
+
+<input id="phone" placeholder="Phone Number" required>
+
+<select id="service">
+<option>Haircut</option>
+<option>Beard Trim</option>
+<option>Hair Colour</option>
+<option>Hair Spa</option>
+</select>
+
+<input type="date" id="date">
+
+<select id="time"></select>
+
+<button>Book Now</button>
+
+</form>
+
+</section>
+
+<section class="section">
+
+<h2>Online Payment</h2>
+
+<p>Scan to Pay Advance</p>
+
+<img width="200"
+src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=demo@upi">
+
+</section>
+
+<section class="section">
+
+<h2>Customer Reviews</h2>
+
+<div class="review">⭐ 4.9 Rating | 800+ Google Reviews</div>
+
+<div class="review">Best barber shop in Cuttack.</div>
+
+</section>
+
+<section class="section">
+
+<h2>Location</h2>
+
+<iframe
+src="https://www.google.com/maps?q=Seven+Point+Zero+The+Barber+Shop+Cuttack&output=embed"
+width="100%"
+height="300"
+style="border:0">
+</iframe>
+
+</section>
+
+<footer>
+
+<p>📍 Sector-13, Cuttack, Odisha</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919090533370">💬</a>
+
+<a class="sticky-book" href="#booking">Book Now</a>
+
+<script>
+
+var timeSelect=document.getElementById("time");
+
+for(let h=10;h<=20;h++){
+let option=document.createElement("option");
+option.text=h+":00";
+timeSelect.add(option);
+}
+
+function book(){
+
+var name=document.getElementById("name").value;
+var phone=document.getElementById("phone").value;
+var service=document.getElementById("service").value;
+var date=document.getElementById("date").value;
+var time=document.getElementById("time").value;
+
+var msg="Appointment Booking:%0AName:"+name+
+"%0APhone:"+phone+
+"%0AService:"+service+
+"%0ADate:"+date+
+"%0ATime:"+time;
+
+window.open("https://wa.me/919090533370?text="+msg);
+
+}
+
+</script>
 
 </body>
 </html>
